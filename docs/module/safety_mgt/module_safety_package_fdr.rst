@@ -48,6 +48,12 @@ As described in :need:`wf__p_formal_rv`, the formal document review is performed
 
 See also the review concept for further information about reviews in general and inspection in particular.
 
+.. note::
+    Rows 1 and 3 can be answered by the documentation build, where the module has the mechanism named in the row in
+    place. Such a row is marked in the comment column as "Answered by the build: <mechanism>". The reviewer still
+    confirms a marked row and states what was confirmed: the build shows that a reference resolves or that a status
+    is current, not that the work product behind it is released and adequate.
+
 .. list-table:: Safety Package Checklist
         :header-rows: 1
 
@@ -61,7 +67,8 @@ See also the review concept for further information about reviews in general and
           - Is a safety package provided which matches the safety plan (i.e. all planned work products referenced)?
           - [YES | NO ]
           - :need:`[[title]] <std_req__iso26262__management_6481>`
-          - <Rationale for result>
+          - <Rationale for result>, or "Answered by the build: <mechanism>. Confirmed: <what the reviewer checked
+            beyond the build>". Mechanism: the package is generated from the work product table of the safety plan.
 
         * - 2
           - Is the argument how functional safety is achieved, provided in the safety package, plausible and sufficient?
@@ -73,7 +80,8 @@ See also the review concept for further information about reviews in general and
           - Are the referenced work products available?
           - [YES | NO ]
           - :need:`[[title]] <std_req__iso26262__management_6482>`
-          - <Rationale for result>
+          - <Rationale for result>, or "Answered by the build: <mechanism>. Confirmed: <what the reviewer checked
+            beyond the build>". Mechanism: the build fails on a ``:need:`` reference that does not resolve.
 
         * - 4
           - Are the referenced work products in released state, including the process safety audit?
