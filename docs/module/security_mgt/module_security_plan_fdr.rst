@@ -53,6 +53,12 @@ As described in :need:`wf__p_formal_security_rv`, the formal document review is 
 
 See also the review concept for further information about reviews in general and inspection in particular.
 
+.. note::
+    Rows 11 can be answered by the documentation build, where the module has the mechanism named in the row in
+    place. Such a row is marked in the comment column as "Answered by the build: <mechanism>". The reviewer still
+    confirms a marked row and states what was confirmed: the build shows that a reference resolves or that a status
+    is current, not that the work product behind it is released and adequate.
+
 .. list-table:: Security Plan Checklist
         :header-rows: 1
 
@@ -131,7 +137,8 @@ See also the review concept for further information about reviews in general and
           - Is Security Plan updated iteratively to show the progress?
           - [YES | NO ]
           - :need:`[[title]] <std_req__isosae21434__prj_management_6421>`
-          - <Rationale for result>
+          - <Rationale for result>, or "Answered by the build: <mechanism>. Confirmed: <what the reviewer checked
+            beyond the build>". Mechanism: the status cells of the work product tables, recomputed on every build.
 
         * - 12
           - If Out-of-context software components is used, are the assumptions documented?
